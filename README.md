@@ -7,6 +7,9 @@
   <a href="https://www.credly.com/badges/cf374089-953a-4673-b2df-7f7b55c5e8cc">
     <img src="https://img.shields.io/badge/AWS-Cloud%20Practitioner-FF9900?style=flat&amp;logo=amazonwebservices&amp;logoColor=white" alt="AWS Certified Cloud Practitioner" />
   </a>
+  <a href="https://www.credly.com/badges/3b051f88-ea53-4c3d-ac33-e02da2d3cf3d/public_url">
+    <img src="https://img.shields.io/badge/AWS-AI%20Practitioner-FF9900?style=flat&amp;logo=amazonwebservices&amp;logoColor=white" alt="AWS Certified AI Practitioner" />
+  </a>
 </p>
 
 <a href="#william-chung-title">
@@ -17,7 +20,7 @@
 - ⚙️ I create smart automations and data workflows.
 - 🌱 I learn and test new AI tools every day.
 - 🚀 I enjoy turning ideas into working products quickly.
-- ☁️ I'm an **[AWS Certified Cloud Practitioner]**.
+- ☁️ I'm an **[AWS Certified Cloud Practitioner]** and **[AWS Certified AI Practitioner]**.
 - 📫 Ask me anything on my **[issues page]**.
 
 <br>
@@ -124,13 +127,16 @@
   </tr>
 </table>
 
-<h2 align="left">AWS Certification</h2>
+<h2 align="left">AWS Certifications</h2>
 
-> Verified credential from Credly.
+> Verified credentials from Credly.
 
 <!--START_SECTION:badges-->
 <a href="https://www.credly.com/badges/cf374089-953a-4673-b2df-7f7b55c5e8cc">
   <img src="https://images.credly.com/size/180x180/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="110" height="110" alt="AWS Certified Cloud Practitioner" />
+</a>
+<a href="https://www.credly.com/badges/3b051f88-ea53-4c3d-ac33-e02da2d3cf3d/public_url">
+  <img src="https://images.credly.com/images/4d4693bb-530e-4bca-9327-de07f3aa2348/linkedin_thumb_image.png" height="110" alt="AWS Certified AI Practitioner" />
 </a>
 <!--END_SECTION:badges-->
 
@@ -154,4 +160,5 @@
 <!-- Links -->
 
 [AWS Certified Cloud Practitioner]: https://www.credly.com/badges/cf374089-953a-4673-b2df-7f7b55c5e8cc "William Chung's AWS credential"
+[AWS Certified AI Practitioner]: https://www.credly.com/badges/3b051f88-ea53-4c3d-ac33-e02da2d3cf3d/public_url "William Chung's AWS AI Practitioner credential"
 [issues page]: https://github.com/Krinkrinnnnn/Krinkrinnnnn/issues "Krinkrinnnnn profile issues"
